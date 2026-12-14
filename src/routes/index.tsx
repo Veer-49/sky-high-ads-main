@@ -34,9 +34,9 @@ const airlines = [
   { name: "Air India Express", type: "Low-cost, short haul", fleet: "100+ aircraft", reach: "20M+ pax / yr" },
   { name: "Akasa Air", type: "New-age low-cost", fleet: "30+ aircraft", reach: "9M+ pax / yr" },
   { name: "SpiceJet", type: "Low-cost carrier", fleet: "50+ aircraft", reach: "12M+ pax / yr" },
-  { name: "Vistara Legacy Routes", type: "Premium full-service", fleet: "Merged into Air India", reach: "Premium metro flyers" },
-  { name: "Alliance Air", type: "Regional / UDAN", fleet: "20+ ATRs", reach: "Tier 2–3 India" },
-  { name: "FLY91 & Star Air", type: "Regional connectors", fleet: "10+ aircraft", reach: "Emerging corridors" },
+  { name: "IndiGo International", type: "Low-cost, long haul", fleet: "International network", reach: "Long-haul flyers" },
+  { name: "Air India International", type: "Full-service, flag carrier", fleet: "Wide-body fleet", reach: "Global routes" },
+  { name: "AirAsia", type: "Low-cost carrier", fleet: "Single-aisle fleet", reach: "Value travellers" },
 ];
 
 const adTypes = [
@@ -103,12 +103,12 @@ const caseStudies = [
 ];
 
 const reasons = [
-  { n: "01", t: "Direct airline mandates", d: "Rate-card access and negotiated inventory with every major Indian carrier — no layers, no markups." },
-  { n: "02", t: "Route-level audience planning", d: "We plan by sector, seat class and departure time, not by vague impressions." },
-  { n: "03", t: "In-house creative for cabin", d: "Designers who know curvature, fabric, print permanence and DGCA-safe material specs." },
-  { n: "04", t: "Compliance handled end-to-end", d: "Airline approvals, DGCA norms, fire-retardant certification and installation windows." },
-  { n: "05", t: "Measurement, not guesswork", d: "QR/UTM attribution, brand-lift studies and boarding-count verified delivery reports." },
-  { n: "06", t: "17 years, 900+ campaigns", d: "One of India's most experienced transit and airline media teams." },
+  { n: "01", t: "Direct airline mandates", d: "Rate-card access and negotiated inventory across major Indian carriers, helping brands access airline advertising opportunities directly." },
+  { n: "02", t: "In-house creative for cabin", d: "Dedicated creative teams for cabin branding, including seatback ads, tray-table graphics, headrest covers and overhead-bin branding." },
+  { n: "03", t: "Compliance handled end-to-end", d: "Complete coordination for airline approvals, creative specifications, safety requirements and installation schedules." },
+  { n: "04", t: "Measurement, not guesswork", d: "QR-code tracking, UTM attribution, campaign analytics and performance reports to measure advertising effectiveness." },
+  { n: "05", t: "17 years, 500+ campaigns", d: "Extensive advertising experience with creative, media planning and execution capabilities across India." },
+  { n: "06", t: "360° passenger journey coverage", d: "Reach travellers before, during and after their journey through e-tickets, boarding passes, in-flight branding, airport displays, lounges and digital retargeting." },
 ];
 
 const leadSchema = z.object({
@@ -142,7 +142,6 @@ function Landing() {
       <WhySmartAds />
       <Magnet />
       <LeadSection />
-      <Footer />
     </main>
   );
 }
@@ -151,8 +150,6 @@ function Landing() {
 function CabinFrame() {
   return (
     <div aria-hidden className="pointer-events-none fixed inset-0 z-40">
-      <div className="overhead-bin absolute inset-x-0 top-0 h-10 md:h-16" />
-      <div className="absolute inset-x-0 top-10 h-px bg-primary/25 md:top-16" />
       <div className="absolute inset-y-0 left-0 w-6 bg-gradient-to-r from-black/70 to-transparent md:w-20" />
       <div className="absolute inset-y-0 right-0 w-6 bg-gradient-to-l from-black/70 to-transparent md:w-20" />
       <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/60 to-transparent" />
@@ -581,17 +578,5 @@ function LeadSection() {
         </div>
       </div>
     </section>
-  );
-}
-
-function Footer() {
-  return (
-    <footer className="relative z-10 border-t border-border bg-cabin px-5 py-12 md:px-24">
-      <div className="mx-auto flex max-w-7xl flex-col gap-4 text-sm text-muted-foreground md:flex-row md:items-center md:justify-between">
-        <p className="font-display text-2xl text-foreground">SmartAds</p>
-        <p>Airline · Airport · Transit media across India</p>
-        <p>© {new Date().getFullYear()} SmartAds Media</p>
-      </div>
-    </footer>
   );
 }
