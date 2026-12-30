@@ -1,4 +1,3 @@
-import { createFileRoute } from "@tanstack/react-router";
 import { useState, type FormEvent } from "react";
 import { z } from "zod";
 
@@ -7,24 +6,6 @@ import insideBranding from "@/assets/inside-branding.jpg";
 import outsideBranding from "@/assets/outside-branding.jpg";
 import inflightMedia from "@/assets/inflight-media.jpg";
 import airportBranding from "@/assets/airport-branding.jpg";
-
-const TITLE = "SmartAds — India's Airline Advertising Agency | Inflight & Aircraft Branding";
-const DESC =
-  "SmartAds plans and executes airline advertising across IndiGo, Air India, Akasa, SpiceJet and more — inflight branding, aircraft livery, tray tables, boarding passes and airport media.";
-
-export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: TITLE },
-      { name: "description", content: DESC },
-      { property: "og:title", content: TITLE },
-      { property: "og:description", content: DESC },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
-  component: Landing,
-});
 
 /* ---------------------------------- data --------------------------------- */
 
@@ -130,7 +111,7 @@ function Eyebrow({ children }: { children: React.ReactNode }) {
   );
 }
 
-function Landing() {
+export default function App() {
   return (
     <main className="relative overflow-hidden bg-cabin">
       <CabinFrame />
